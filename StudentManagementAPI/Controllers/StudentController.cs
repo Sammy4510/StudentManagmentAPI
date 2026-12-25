@@ -10,7 +10,7 @@ namespace StudentManagementAPI.Controllers
         [HttpGet]
         public IActionResult GetStudents()
         {
-            return Ok("Welcome to the Student Management API!");
+            return Ok("Welcome to the Student Management API - Version 2");
 
         }
     }
